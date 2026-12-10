@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-glow: glow 15s ease-in-out infinite;
+
+  @keyframes glow {
+    0%, 100% { box-shadow: 0 2px 12px 0 #009246; }
+    25%      { box-shadow: 0 2px 12px 0 #f4f5f0; } 
+    50%      { box-shadow: 0 2px 12px 0 #ce2b37; }
+  }
+}
+
+@theme {
+  --animate-glow-card: glow 3s ease-in-out infinite;
+
+  @keyframes glow {
+    0%, 100% { box-shadow: 2px 2px 2px 3 #009246; }
+    25%      { box-shadow: 2px 2px 2px 3 #f4f5f0; } 
+    50%      { box-shadow: 2px 2px 2px 3 #ce2b37; }
+  }
+}
